@@ -341,4 +341,4 @@ The seed script (`npm run seed`) creates ready-to-use demo data:
 
 ## License
 
-This project does not currently include a license file.
+This project is licensed under the [MIT License](LICENSE).
